@@ -21,5 +21,6 @@ This will prompt a password reset input, choose `root` as user
 4. login into gitlab using the new password and user `root`
 - Check your ip adress: `ipconfig` in windows, to see your local ip address or `ip a` on linux
 - In a browser, go to that adress, login as root and admin your gitlab `http:\\x.x.x.x\users/sign_in
+- You can do the same by doing `http:\\localhost`, but we want the ip in case you have more than one computers on the same netweork trying to access the local server
 
 
